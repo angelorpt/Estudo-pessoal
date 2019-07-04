@@ -15,6 +15,9 @@ class CreateContatosTable extends Migration
     {
         Schema::create('contatos', function (Blueprint $table) {
             $table->increments('id');
+            $table->string('nome');
+            $table->string('telefone');
+            $table->string('email');
             $table->timestamps();
         });
     }
